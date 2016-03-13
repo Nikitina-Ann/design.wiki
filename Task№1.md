@@ -19,7 +19,8 @@
 3. Менеджер заключает договоры.   
 4. Менеджер отправляет клиентам специальные предложения.  
 
-#2. Разработка [вариантов использования] (https://github.com/Nikitina-Ann/design/blob/master/UseCase.PNG)
+#2. Разработка вариантов использования
+[Use Case diagram] (https://github.com/Nikitina-Ann/design/blob/master/UseCase.PNG)
 
 #3. Подробное описание вариантов использования 
 ##Процесс получения кредита
